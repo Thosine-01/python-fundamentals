@@ -1,0 +1,1 @@
+places = ['Germany', 'South Africa', 'United Sate', 'Canada', 'Australia']
